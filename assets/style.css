@@ -111,12 +111,15 @@ th, td { border: 1px solid var(--border); padding: 0.4rem 0.75rem; text-align: l
 
 .book-list { list-style: none; padding: 0; }
 .book-list li { display: flex; gap: 1.5rem; margin-bottom: 2.5rem; }
-.book-list .cover { flex: 0 0 auto; width: 120px; }
+.book-list li > a { flex: 0 0 120px; }
+.book-list .cover { width: 120px; }
 .book-list h2 { margin-top: 0; }
 .book-list h2 a { color: var(--text); text-decoration: none; }
 
 .book { display: flex; gap: 2rem; align-items: flex-start; }
 .book .cover { flex: 0 0 auto; width: 240px; }
+
+.coming-soon { color: var(--muted); font-weight: 600; }
 
 .buy-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
 main .button {

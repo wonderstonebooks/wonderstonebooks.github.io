@@ -12,7 +12,7 @@ title: Book Title
 subtitle: A Novel
 order: 3
 cover: /assets/img/book-title.jpg
-description: One-sentence hook shown on the Books page and in link previews.
+description: One-sentence hook shown in link previews.
 buy:
   - label: Amazon
     url: https://...
@@ -22,6 +22,8 @@ buy:
 
 Back-cover copy in GitHub-flavored Markdown.
 ```
+
+Before the book is on sale, set `coming_soon: Coming soon on Amazon` in place of `buy`.
 
 Push to `main`. It appears at `/books/slug/` and on the Books page, sorted by `order`. Put cover images in `assets/img/` (2:3 aspect ratio).
 

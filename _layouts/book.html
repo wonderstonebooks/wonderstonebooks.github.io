@@ -7,6 +7,7 @@ layout: default
     <h1>{{ page.title }}</h1>
     {% if page.subtitle %}<p class="meta">{{ page.subtitle }}</p>{% endif %}
     {{ content }}
+    {% if page.coming_soon %}<p class="coming-soon">{{ page.coming_soon }}</p>{% endif %}
     {% include buy-links.html links=page.buy %}
   </div>
 </article>

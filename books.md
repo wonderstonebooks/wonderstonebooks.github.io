@@ -14,7 +14,8 @@ permalink: /books/
     <a href="{{ book.url | relative_url }}"><img class="cover" src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title }}" width="120" height="180"></a>
     <div>
       <h2><a href="{{ book.url | relative_url }}">{{ book.title }}</a></h2>
-      <p>{{ book.description }}</p>
+      {{ book.content | markdownify }}
+      {% if book.coming_soon %}<p class="coming-soon">{{ book.coming_soon }}</p>{% endif %}
       {% include buy-links.html links=book.buy %}
     </div>
   </li>
